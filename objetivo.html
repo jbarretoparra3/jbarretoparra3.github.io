@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objetivo - Mi Sitio Web</title>
+    <style>
+        /* 1. Estilos Base (Iguales para mantener consistencia) */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        /* 2. Menú Superior */
+        header {
+            background-color: #1a252f;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-menu {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-item { margin: 0 15px; }
+
+        .nav-link {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover { color: #3498db; }
+
+        /* 3. Contenedor de la Página de Objetivo */
+        .content-wrapper {
+            max-width: 850px;
+            margin: 40px auto;
+            background: white;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            color: #1a252f;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+
+        /* 4. Estilo de la Imagen Central */
+        .imagen-central-container {
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .imagen-objetivo {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        /* 5. Bloques de Texto */
+        .texto-superior {
+            font-size: 1.2rem;
+            border-left: 5px solid #3498db;
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .texto-inferior {
+            font-size: 1.1rem;
+            column-count: 1; /* Puedes poner 2 para que se vea como periódico */
+            margin-top: 20px;
+        }
+
+        /* Responsivo */
+        @media (max-width: 600px) {
+            .content-wrapper { padding: 25px; margin: 20px; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="objetivo.html" class="nav-link" style="color: #3498db;">Objetivo</a></li>
+                <li class="nav-item"><a href="historia.html" class="nav-link">Historia</a></li>
+                <li class="nav-item"><a href="trabajadores.html" class="nav-link">Trabajadores</a></li>
+                <li class="nav-item"><a href="calificanos.html" class="nav-link">Califícanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        
+        <h1>Nuestros Objetivos</h1>
+
+        <div class="texto-superior">
+            <p><strong>Nuestra meta principal</strong> es transformar la manera en que se gestionan los proyectos artesanales, 
+            enfocándonos en la eficiencia técnica y el diseño centrado en el usuario.</p>
+        </div>
+
+        <div class="imagen-central-container">
+            <img src="imagen/objetivos.jpg" alt="Imagen representativa de objetivos" class="objetivos">
+        </div>
+
+        <div class="texto-inferior">
+            <p>Para lograrlo, nos basamos en tres pilares fundamentales: la innovación constante en herramientas de maquinas, 
+            el desarrollo de diseños optimizado y un compromiso inquebrantable con la calidad en cada entrega.</p>
+            
+            <p>Buscamos no solo cumplir con las expectativas, sino superarlas mediante un trabajo en equipo disciplinado 
+            y una visión clara del futuro tecnológico.</p>
+        </div>
+
+    </main>
+<div style="display: flex; justify-content: center; align-items: center;">
+    <video width="640" height="360" controls>
+        <source src="videos/video.mp4" type="video/mp4">
+        Tu navegador no soporta el formato de video.
+    </video>
+</div>
+</body>
+</html>

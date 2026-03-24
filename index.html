@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web</title>
+    <style>
+        /* 1. Estilos Base */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            line-height: 1.6;
+        }
+
+        /* 2. Menú Superior */
+        header {
+            background-color: #1a252f;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-menu {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-item {
+            margin: 0 15px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #3498db;
+        }
+
+        /* 3. Contenedor de Contenido */
+        .main-content {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* 4. Estilo para el Texto */
+        .bloque-texto {
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            color: #333;
+        }
+
+        /* 5. Estilo para las 2 Imágenes (Lado a lado) */
+        .contenedor-imagenes {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Divide en 2 columnas iguales */
+            gap: 20px; /* Espacio entre imágenes */
+            margin-bottom: 30px;
+        }
+
+        .imagen-estilo {
+            width: 100%;
+            height: 350px; /* Altura fija para orden */
+            object-fit: cover; /* Ajusta la foto sin deformarla */
+            border-radius: 8px;
+            border: 2px solid #ddd;
+        }
+
+        /* Ajuste para celulares */
+        @media (max-width: 768px) {
+            .contenedor-imagenes {
+                grid-template-columns: 1fr; /* Una imagen sobre otra en móvil */
+            }
+            .nav-menu {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="objetivo.html" class="nav-link">Objetivo</a></li>
+                <li class="nav-item"><a href="historia.html" class="nav-link">Historia</a></li>
+                <li class="nav-item"><a href="trabajadores.html" class="nav-link">Trabajadores</a></li>
+                <li class="nav-item"><a href="calificanos.html" class="nav-link">Califícanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        
+        <section class="bloque-texto">
+            <h1>Bienvenido a nuestro negocio</h1>
+            <p> Somos un negocio de cerigrafia donde puedes contactarnos para hacernos tus pedidos a tu 
+                gusto ya sea trabajos individuales o por mayoreo que es el modo que mas manejamos.
+            </p>
+        </section>
+<section class="contenedor-imagenes">
+    <img src="imagen/trabajo.jpg" alt="Descripción 1" class="imagen-estilo">
+    <img src="imagen/pasos.jpg" alt="Descripción 2" class="imagen-estilo">
+</section>
+
+        <section class="bloque-texto">
+            <h2>Detalles Adicionales</h2>
+            <p>Transformamos tus ideas en impresión.
+En nuestro taller de serigrafía cuidamos cada detalle para que tus proyectos destaquen con calidad y creatividad. <br>
+📩 Escríbenos: GyRdis@hotmail.com <br>
+📞 Llámanos: +52 322 728 5842 <br>
+📍 Puerto Vallarta, Jalisco, México
+</p>
+        </section>
+
+    </main>
+
+</body>
+</html>
